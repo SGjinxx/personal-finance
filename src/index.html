@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101413">
+  <meta name="description" content="My Finance — личный учёт доходов, расходов и накоплений.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; manifest-src 'self'; worker-src 'self'; connect-src 'self' https://qxybtkiyfjjtzomxouph.supabase.co">
+  <title>My Finance</title>
+  <link rel="icon" href="./icons/icon-192.png">
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./styles.css?v=__VERSION__">
+  <script src="./vendor/supabase.js?v=__VERSION__" defer></script>
+  <script src="./app.js?v=__VERSION__" type="module"></script>
+</head>
+<body>
+  <noscript>Для работы My Finance включите JavaScript.</noscript>
+  <div id="app" aria-busy="true">
+    <div class="initial"><img alt="" src="./icons/icon-192.png" width="56" height="56"><p>Загружаем My Finance…</p></div>
+  </div>
+  <dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+  <div id="notice" class="notice" role="status" aria-live="polite"></div>
+</body>
+</html>
